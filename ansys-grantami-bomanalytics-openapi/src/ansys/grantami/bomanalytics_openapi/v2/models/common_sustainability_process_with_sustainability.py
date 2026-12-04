@@ -66,7 +66,7 @@ class CommonSustainabilityProcessWithSustainability(ModelBase):
         "embodied_energy": "CommonValueWithUnit",
         "equivalent_references": "list[CommonOutputProcessEquivalentProcessReference]",
         "external_identity": "str",
-        "id": "str",
+        "id_": "str",
         "name": "str",
         "reference_type": "str",
         "reference_value": "str",
@@ -79,7 +79,7 @@ class CommonSustainabilityProcessWithSustainability(ModelBase):
         "embodied_energy": "EmbodiedEnergy",
         "equivalent_references": "EquivalentReferences",
         "external_identity": "ExternalIdentity",
-        "id": "Id",
+        "id_": "Id",
         "name": "Name",
         "reference_type": "ReferenceType",
         "reference_value": "ReferenceValue",
@@ -103,7 +103,7 @@ class CommonSustainabilityProcessWithSustainability(ModelBase):
         embodied_energy: "CommonValueWithUnit | Unset_Type" = Unset,
         equivalent_references: "list[CommonOutputProcessEquivalentProcessReference] | None | Unset_Type" = Unset,
         external_identity: "str | None | Unset_Type" = Unset,
-        id: "str | None | Unset_Type" = Unset,
+        id_: "str | None | Unset_Type" = Unset,
         name: "str | None | Unset_Type" = Unset,
         reference_type: "str | None | Unset_Type" = Unset,
         reference_value: "str | None | Unset_Type" = Unset,
@@ -118,7 +118,7 @@ class CommonSustainabilityProcessWithSustainability(ModelBase):
         embodied_energy: CommonValueWithUnit, optional
         equivalent_references: list[CommonOutputProcessEquivalentProcessReference] | None, optional
         external_identity: str | None, optional
-        id: str | None, optional
+        id_: str | None, optional
         name: str | None, optional
         reference_type: str | None, optional
         reference_value: str | None, optional
@@ -137,7 +137,7 @@ class CommonSustainabilityProcessWithSustainability(ModelBase):
         self._reference_type: str | None | Unset_Type = Unset
         self._reference_value: str | None | Unset_Type = Unset
         self._database_key: str | None | Unset_Type = Unset
-        self._id: str | None | Unset_Type = Unset
+        self._id_: str | None | Unset_Type = Unset
 
         if embodied_energy is not Unset:
             self.embodied_energy = embodied_energy
@@ -157,8 +157,8 @@ class CommonSustainabilityProcessWithSustainability(ModelBase):
             self.reference_value = reference_value
         if database_key is not Unset:
             self.database_key = database_key
-        if id is not Unset:
-            self.id = id
+        if id_ is not Unset:
+            self.id_ = id_
 
     @property
     def embodied_energy(self) -> "CommonValueWithUnit | Unset_Type":
@@ -379,28 +379,28 @@ class CommonSustainabilityProcessWithSustainability(ModelBase):
         self._database_key = database_key
 
     @property
-    def id(self) -> "str | None | Unset_Type":
-        """Gets the id of this CommonSustainabilityProcessWithSustainability.
+    def id_(self) -> "str | None | Unset_Type":
+        """Gets the id_ of this CommonSustainabilityProcessWithSustainability.
         Many elements in the input BoM schema allow for an XML ID attribute (called 'id') to be set. If this was set in the input BoM, its value is returned in this property. If no value was set in the input BoM an arbitrary, a unique value will be assigned.
 
         Returns
         -------
         str | None | Unset_Type
-            The id of this CommonSustainabilityProcessWithSustainability.
+            The id_ of this CommonSustainabilityProcessWithSustainability.
         """
-        return self._id
+        return self._id_
 
-    @id.setter
-    def id(self, id: "str | None | Unset_Type") -> None:
-        """Sets the id of this CommonSustainabilityProcessWithSustainability.
+    @id_.setter
+    def id_(self, id_: "str | None | Unset_Type") -> None:
+        """Sets the id_ of this CommonSustainabilityProcessWithSustainability.
         Many elements in the input BoM schema allow for an XML ID attribute (called 'id') to be set. If this was set in the input BoM, its value is returned in this property. If no value was set in the input BoM an arbitrary, a unique value will be assigned.
 
         Parameters
         ----------
-        id: str | None | Unset_Type
-            The id of this CommonSustainabilityProcessWithSustainability.
+        id_: str | None | Unset_Type
+            The id_ of this CommonSustainabilityProcessWithSustainability.
         """
-        self._id = id
+        self._id_ = id_
 
     @classmethod
     def get_real_child_model(cls, data: dict[str, str]) -> str:
