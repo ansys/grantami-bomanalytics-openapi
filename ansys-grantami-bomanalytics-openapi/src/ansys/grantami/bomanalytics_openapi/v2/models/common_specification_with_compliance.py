@@ -65,7 +65,7 @@ class CommonSpecificationWithCompliance(ModelBase):
         "database_key": "str",
         "equivalent_references": "list[CommonOutputSpecificationEquivalentSpecificationReference]",
         "external_identity": "str",
-        "id": "str",
+        "id_": "str",
         "indicators": "list[CommonIndicatorResult]",
         "materials": "list[CommonMaterialWithCompliance]",
         "name": "str",
@@ -80,7 +80,7 @@ class CommonSpecificationWithCompliance(ModelBase):
         "database_key": "DatabaseKey",
         "equivalent_references": "EquivalentReferences",
         "external_identity": "ExternalIdentity",
-        "id": "Id",
+        "id_": "Id",
         "indicators": "Indicators",
         "materials": "Materials",
         "name": "Name",
@@ -108,7 +108,7 @@ class CommonSpecificationWithCompliance(ModelBase):
         database_key: "str | None | Unset_Type" = Unset,
         equivalent_references: "list[CommonOutputSpecificationEquivalentSpecificationReference] | None | Unset_Type" = Unset,
         external_identity: "str | None | Unset_Type" = Unset,
-        id: "str | None | Unset_Type" = Unset,
+        id_: "str | None | Unset_Type" = Unset,
         indicators: "list[CommonIndicatorResult] | None | Unset_Type" = Unset,
         materials: "list[CommonMaterialWithCompliance] | None | Unset_Type" = Unset,
         name: "str | None | Unset_Type" = Unset,
@@ -125,7 +125,7 @@ class CommonSpecificationWithCompliance(ModelBase):
         database_key: str | None, optional
         equivalent_references: list[CommonOutputSpecificationEquivalentSpecificationReference] | None, optional
         external_identity: str | None, optional
-        id: str | None, optional
+        id_: str | None, optional
         indicators: list[CommonIndicatorResult] | None, optional
         materials: list[CommonMaterialWithCompliance] | None, optional
         name: str | None, optional
@@ -147,7 +147,7 @@ class CommonSpecificationWithCompliance(ModelBase):
         self._reference_type: str | None | Unset_Type = Unset
         self._reference_value: str | None | Unset_Type = Unset
         self._database_key: str | None | Unset_Type = Unset
-        self._id: str | None | Unset_Type = Unset
+        self._id_: str | None | Unset_Type = Unset
 
         if indicators is not Unset:
             self.indicators = indicators
@@ -171,8 +171,8 @@ class CommonSpecificationWithCompliance(ModelBase):
             self.reference_value = reference_value
         if database_key is not Unset:
             self.database_key = database_key
-        if id is not Unset:
-            self.id = id
+        if id_ is not Unset:
+            self.id_ = id_
 
     @property
     def indicators(self) -> "list[CommonIndicatorResult] | None | Unset_Type":
@@ -432,28 +432,28 @@ class CommonSpecificationWithCompliance(ModelBase):
         self._database_key = database_key
 
     @property
-    def id(self) -> "str | None | Unset_Type":
-        """Gets the id of this CommonSpecificationWithCompliance.
+    def id_(self) -> "str | None | Unset_Type":
+        """Gets the id_ of this CommonSpecificationWithCompliance.
         Many elements in the input BoM schema allow for an XML ID attribute (called 'id') to be set. If this was set in the input BoM, its value is returned in this property. If no value was set in the input BoM an arbitrary, a unique value will be assigned.
 
         Returns
         -------
         str | None | Unset_Type
-            The id of this CommonSpecificationWithCompliance.
+            The id_ of this CommonSpecificationWithCompliance.
         """
-        return self._id
+        return self._id_
 
-    @id.setter
-    def id(self, id: "str | None | Unset_Type") -> None:
-        """Sets the id of this CommonSpecificationWithCompliance.
+    @id_.setter
+    def id_(self, id_: "str | None | Unset_Type") -> None:
+        """Sets the id_ of this CommonSpecificationWithCompliance.
         Many elements in the input BoM schema allow for an XML ID attribute (called 'id') to be set. If this was set in the input BoM, its value is returned in this property. If no value was set in the input BoM an arbitrary, a unique value will be assigned.
 
         Parameters
         ----------
-        id: str | None | Unset_Type
-            The id of this CommonSpecificationWithCompliance.
+        id_: str | None | Unset_Type
+            The id_ of this CommonSpecificationWithCompliance.
         """
-        self._id = id
+        self._id_ = id_
 
     @classmethod
     def get_real_child_model(cls, data: dict[str, str]) -> str:

@@ -61,7 +61,7 @@ class CommonCoatingWithCompliance(ModelBase):
         Name of the property used as discriminator for subtypes.
     """
     swagger_types: dict[str, str] = {
-        "id": "str",
+        "id_": "str",
         "indicators": "list[CommonIndicatorResult]",
         "reference_type": "str",
         "reference_value": "str",
@@ -69,7 +69,7 @@ class CommonCoatingWithCompliance(ModelBase):
     }
 
     attribute_map: dict[str, str] = {
-        "id": "Id",
+        "id_": "Id",
         "indicators": "Indicators",
         "reference_type": "ReferenceType",
         "reference_value": "ReferenceValue",
@@ -86,7 +86,7 @@ class CommonCoatingWithCompliance(ModelBase):
     def __init__(
         self,
         *,
-        id: "str | None | Unset_Type" = Unset,
+        id_: "str | None | Unset_Type" = Unset,
         indicators: "list[CommonIndicatorResult] | None | Unset_Type" = Unset,
         reference_type: "str | None | Unset_Type" = Unset,
         reference_value: "str | None | Unset_Type" = Unset,
@@ -96,7 +96,7 @@ class CommonCoatingWithCompliance(ModelBase):
 
         Parameters
         ----------
-        id: str | None, optional
+        id_: str | None, optional
         indicators: list[CommonIndicatorResult] | None, optional
         reference_type: str | None, optional
         reference_value: str | None, optional
@@ -106,7 +106,7 @@ class CommonCoatingWithCompliance(ModelBase):
         self._substances: list[CommonSubstanceWithCompliance] | None | Unset_Type = Unset
         self._reference_type: str | None | Unset_Type = Unset
         self._reference_value: str | None | Unset_Type = Unset
-        self._id: str | None | Unset_Type = Unset
+        self._id_: str | None | Unset_Type = Unset
 
         if indicators is not Unset:
             self.indicators = indicators
@@ -116,8 +116,8 @@ class CommonCoatingWithCompliance(ModelBase):
             self.reference_type = reference_type
         if reference_value is not Unset:
             self.reference_value = reference_value
-        if id is not Unset:
-            self.id = id
+        if id_ is not Unset:
+            self.id_ = id_
 
     @property
     def indicators(self) -> "list[CommonIndicatorResult] | None | Unset_Type":
@@ -210,28 +210,28 @@ class CommonCoatingWithCompliance(ModelBase):
         self._reference_value = reference_value
 
     @property
-    def id(self) -> "str | None | Unset_Type":
-        """Gets the id of this CommonCoatingWithCompliance.
+    def id_(self) -> "str | None | Unset_Type":
+        """Gets the id_ of this CommonCoatingWithCompliance.
         Many elements in the input BoM schema allow for an XML ID attribute (called 'id') to be set. If this was set in the input BoM, its value is returned in this property. If no value was set in the input BoM an arbitrary, a unique value will be assigned.
 
         Returns
         -------
         str | None | Unset_Type
-            The id of this CommonCoatingWithCompliance.
+            The id_ of this CommonCoatingWithCompliance.
         """
-        return self._id
+        return self._id_
 
-    @id.setter
-    def id(self, id: "str | None | Unset_Type") -> None:
-        """Sets the id of this CommonCoatingWithCompliance.
+    @id_.setter
+    def id_(self, id_: "str | None | Unset_Type") -> None:
+        """Sets the id_ of this CommonCoatingWithCompliance.
         Many elements in the input BoM schema allow for an XML ID attribute (called 'id') to be set. If this was set in the input BoM, its value is returned in this property. If no value was set in the input BoM an arbitrary, a unique value will be assigned.
 
         Parameters
         ----------
-        id: str | None | Unset_Type
-            The id of this CommonCoatingWithCompliance.
+        id_: str | None | Unset_Type
+            The id_ of this CommonCoatingWithCompliance.
         """
-        self._id = id
+        self._id_ = id_
 
     @classmethod
     def get_real_child_model(cls, data: dict[str, str]) -> str:

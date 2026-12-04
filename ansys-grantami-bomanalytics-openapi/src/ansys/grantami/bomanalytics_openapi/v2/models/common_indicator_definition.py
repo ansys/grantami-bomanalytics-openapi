@@ -66,7 +66,7 @@ class CommonIndicatorDefinition(ModelBase):
         "ignore_process_chemicals": "bool",
         "legislation_ids": "list[str]",
         "name": "str",
-        "type": "str",
+        "type_": "str",
     }
 
     attribute_map: dict[str, str] = {
@@ -75,7 +75,7 @@ class CommonIndicatorDefinition(ModelBase):
         "ignore_process_chemicals": "IgnoreProcessChemicals",
         "legislation_ids": "LegislationIds",
         "name": "Name",
-        "type": "Type",
+        "type_": "Type",
     }
 
     subtype_mapping: dict[str, str] = {}
@@ -90,7 +90,7 @@ class CommonIndicatorDefinition(ModelBase):
         ignore_process_chemicals: "bool | None | Unset_Type" = Unset,
         legislation_ids: "list[str] | None | Unset_Type" = Unset,
         name: "str | Unset_Type" = Unset,
-        type: "str | Unset_Type" = Unset,
+        type_: "str | Unset_Type" = Unset,
     ) -> None:
         """CommonIndicatorDefinition - a model defined in Swagger
 
@@ -101,14 +101,14 @@ class CommonIndicatorDefinition(ModelBase):
         ignore_process_chemicals: bool | None, optional
         legislation_ids: list[str] | None, optional
         name: str, optional
-        type: str, optional
+        type_: str, optional
         """
         self._name: str | Unset_Type = Unset
         self._legislation_ids: list[str] | None | Unset_Type = Unset
         self._default_threshold_percentage: float | None | Unset_Type = Unset
         self._ignore_exemptions: bool | None | Unset_Type = Unset
         self._ignore_process_chemicals: bool | None | Unset_Type = Unset
-        self._type: str | Unset_Type = Unset
+        self._type_: str | Unset_Type = Unset
 
         if name is not Unset:
             self.name = name
@@ -120,8 +120,8 @@ class CommonIndicatorDefinition(ModelBase):
             self.ignore_exemptions = ignore_exemptions
         if ignore_process_chemicals is not Unset:
             self.ignore_process_chemicals = ignore_process_chemicals
-        if type is not Unset:
-            self.type = type
+        if type_ is not Unset:
+            self.type_ = type_
 
     @property
     def name(self) -> "str | Unset_Type":
@@ -241,29 +241,29 @@ class CommonIndicatorDefinition(ModelBase):
         self._ignore_process_chemicals = ignore_process_chemicals
 
     @property
-    def type(self) -> "str | Unset_Type":
-        """Gets the type of this CommonIndicatorDefinition.
+    def type_(self) -> "str | Unset_Type":
+        """Gets the type_ of this CommonIndicatorDefinition.
 
         Returns
         -------
         str | Unset_Type
-            The type of this CommonIndicatorDefinition.
+            The type_ of this CommonIndicatorDefinition.
         """
-        return self._type
+        return self._type_
 
-    @type.setter
-    def type(self, type: "str | Unset_Type") -> None:
-        """Sets the type of this CommonIndicatorDefinition.
+    @type_.setter
+    def type_(self, type_: "str | Unset_Type") -> None:
+        """Sets the type_ of this CommonIndicatorDefinition.
 
         Parameters
         ----------
-        type: str | Unset_Type
-            The type of this CommonIndicatorDefinition.
+        type_: str | Unset_Type
+            The type_ of this CommonIndicatorDefinition.
         """
         # Field is not nullable
-        if type is None:
-            raise ValueError("Invalid value for 'type', must not be 'None'")
-        self._type = type
+        if type_ is None:
+            raise ValueError("Invalid value for 'type_', must not be 'None'")
+        self._type_ = type_
 
     @classmethod
     def get_real_child_model(cls, data: dict[str, str]) -> str:
